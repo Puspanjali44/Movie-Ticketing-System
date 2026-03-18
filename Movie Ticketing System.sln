@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movie Ticketing System", "Movie Ticketing System.csproj", "{895D0AC0-4A36-48F6-B4C1-8B70A3E18F44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{895D0AC0-4A36-48F6-B4C1-8B70A3E18F44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{895D0AC0-4A36-48F6-B4C1-8B70A3E18F44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{895D0AC0-4A36-48F6-B4C1-8B70A3E18F44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{895D0AC0-4A36-48F6-B4C1-8B70A3E18F44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C6293BB-7D0D-49A2-A3FF-081B1A1C692A}
+	EndGlobalSection
+EndGlobal
